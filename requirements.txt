@@ -1,0 +1,23 @@
+# ── Core RAG framework ──────────────────────────────────────────────────────────
+llama-index-core>=0.10.0
+llama-index-vector-stores-chroma>=0.1.0
+llama-index-embeddings-huggingface>=0.2.0
+llama-index-llms-ollama>=0.1.0
+llama-index-readers-file>=0.1.0
+
+# ── Vector database ─────────────────────────────────────────────────────────────
+chromadb>=0.5.0
+
+# ── Local embeddings (downloaded once from HuggingFace Hub, ~130 MB) ───────────
+sentence-transformers>=2.6.0
+transformers>=4.36.0,<5.0.0
+numpy<2.0
+scipy<1.14.0
+
+# ── UI ──────────────────────────────────────────────────────────────────────────
+streamlit>=1.32.0
+
+# ── Utilities ───────────────────────────────────────────────────────────────────
+python-dotenv>=1.0.0
+pypdf>=3.0.0
+tiktoken>=0.5.0

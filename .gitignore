@@ -1,0 +1,36 @@
+# Environment — never commit API keys
+.env
+
+# Vector store — regenerated from source PDFs, not tracked in git
+chroma_db/
+
+# Source PDFs — potentially proprietary, excluded by default
+docs/*.pdf
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Streamlit
+.streamlit/secrets.toml
